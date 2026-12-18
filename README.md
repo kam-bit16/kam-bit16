@@ -5,6 +5,7 @@ Programma
 ---------
 
 I like to code. Mostly in Python now, but started my journey in C.
+
 <b>My Repositories</b>
 
 <div width="100%" align="center"><a href="https://github.com/kam-bit16/nvim-config" align="left"><img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=kam-bit16&repo=nvim-config&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a><a href="https://github.com/kam-bit16/science-notes" align="right"><img align="right" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=kam-bit16&repo=science-notes&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a></div><br /><br /><br /><br /><br /><br /><br />
